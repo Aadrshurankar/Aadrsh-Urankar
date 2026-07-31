@@ -1,140 +1,191 @@
 <h1 align="center">Hi 👋, I'm Aadrsh Urankar</h1>
-<h3 align="center">Aspiring Data Analyst | MIS Executive | SQL | Excel | Python</h3>
+
+<h3 align="center">
+Junior Data Operation Executive | MIS Executive | Data Analyst
+</h3>
+
+<!-- <p align="center">
+I transform raw data into meaningful insights using Excel, SQL, and interactive dashboards.
+</p> -->
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aadrsh-urankar777/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
-  </a>
-  <a href="https://github.com/Aadrshurankar">
-    <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github">
-  </a>
+<a href="https://www.linkedin.com/in/aadrsh-urankar777/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:aadrshurankar@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Aadrshurankar">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white   "/>
+</a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
 🎓 B.Sc. Computer Science Graduate
 
 📊 Passionate about Data Analytics, MIS Reporting, and Business Intelligence.
 
-📈 Skilled in transforming raw data into interactive dashboards and meaningful business insights.
+📈 Experienced in building interactive dashboards and KPI reports using Microsoft Excel.
 
-💡 Interested in Data Analysis, Dashboard Development, SQL, and Python.
+💡 Interested in solving business problems with data.
 
-🌱 Currently learning:
-- Advanced Python
-- SQL
+🌱 Currently learning
+
 - Power BI
-- Data Analytics
+- Advanced SQL
+- Python for Data Analytics
+- Data Visualization
 
 ---
 
-## 🛠️ Skills
+# 🚀 Technical Skills
 
 ### 📊 Data Analytics
+
 - Microsoft Excel
+- Advanced Excel
 - Pivot Tables
 - Pivot Charts
 - Dashboard Development
+- KPI Reporting
 - Data Cleaning
 - Data Validation
-- KPI Reporting
-- Business Reporting
 - VLOOKUP
 - XLOOKUP
 - INDEX-MATCH
+- Conditional Formatting
 
-### 💾 Database
+### 🗄 Database
+
 - SQL
 - MySQL
 
 ### 💻 Programming
+
 - Python
 - HTML
 - CSS
 - JavaScript
 
-### 🧰 Tools
-- VS Code
+### 🛠 Tools
+
 - Git
 - GitHub
+- VS Code
 - MS Office
 - Canva
 
 ---
 
-## 📂 Featured Projects
+# 📂 Featured Projects
 
 ### 🚦 Road Accident Analysis Dashboard
-- Interactive Excel Dashboard
-- KPI Reporting
-- Accident Trend Analysis
-- Vehicle Analysis
-- Road Type Analysis
 
-### 🛒 Blinkit Sales Dashboard
-- Sales Performance Dashboard
-- Revenue Analysis
-- Product Analysis
-- Business KPIs
+📌 Interactive Excel Dashboard
+
+📌 KPI Reporting
+
+📌 Casualty Analysis
+
+📌 Road Type Analysis
+
+📌 Vehicle Analysis
+
+---
 
 ### ⚡ EV Market Analysis Dashboard
-- Market Share Analysis
-- Brand Performance
-- Sales Trends
-- Interactive Dashboard
+
+📌 Cleaned & analyzed 8,500+ records
+
+📌 Brand Performance
+
+📌 Market Share Analysis
+
+📌 Sales Dashboard
 
 ---
 
-## 📈 GitHub Stats
+### 🛒 Blinkit Sales Dashboard
+
+📌 Sales Analysis
+
+📌 Revenue Dashboard
+
+📌 Product Performance
+
+📌 Business KPIs
+
+---
+
+# 📊 GitHub Statistics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Aadrshurankar&show_icons=true&theme=tokyonight">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Aadrshurankar&show_icons=true&theme=github_dark"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aadrshurankar&layout=compact&theme=tokyonight">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aadrshurankar&layout=compact&theme=github_dark"/>
 
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+# 🔥 GitHub Streak
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Aadrshurankar&theme=tokyonight">
+<img src="https://streak-stats.demolab.com?user=Aadrshurankar&theme=github-dark-blue"/>
 
 </p>
 
 ---
 
-## 🎯 Current Goals
+# 📈 2026 Goals
 
-- Build more Data Analytics Projects
-- Learn Power BI
-- Master SQL
-- Improve Python Skills
-- Contribute to Open Source
+🎯 Build 20+ Data Analytics Projects
 
----
+🎯 Master SQL
 
-## 📫 Connect with Me
+🎯 Learn Power BI
 
-📧 Email: **aadrshurankar@gmail.com**
+🎯 Improve Python for Data Analysis
 
-💼 LinkedIn:
-https://www.linkedin.com/in/aadrsh-urankar777/
-
-🐙 GitHub:
-https://github.com/Aadrshurankar
+🎯 Contribute to Open Source
 
 ---
 
-## 💬 Quote
+# 📌 Currently Working On
 
-> "Turning data into decisions through analysis, visualization, and continuous learning."
+✔ Python Practice Repository
+
+✔ SQL Practice Repository
+
+✔ Excel Dashboard Projects
+
+✔ Power BI Portfolio Projects
 
 ---
 
-⭐ Thanks for visiting my profile!
+# 📫 Contact
+
+📧 **Email:** aadrshurankar@gmail.com
+
+💼 **LinkedIn:** https://www.linkedin.com/in/aadrsh-urankar777/
+
+🐙 **GitHub:** https://github.com/Aadrshurankar
+
+---
+
+# 💬 Quote
+
+> **"Data tells a story—my job is to uncover it and present it in a way that drives better decisions."**
+
+---
+
+<p align="center">
+⭐ Thank you for visiting my profile! Feel free to explore my repositories and connect with me.
+</p>
